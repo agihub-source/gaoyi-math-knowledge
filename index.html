@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高一下学期数学知识点 - 北师大版</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+        h1 { color: #00d4ff; font-size: 2.5em; margin-bottom: 10px; }
+        .subtitle { color: #888; font-size: 1.2em; }
+        .meta { 
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .meta-item {
+            background: rgba(0,212,255,0.1);
+            padding: 8px 16px;
+            border-radius: 20px;
+            color: #00d4ff;
+        }
+        
+        .chapter {
+            background: rgba(255,255,255,0.03);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .chapter-title {
+            color: #ff6b6b;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .chapter-title::before {
+            content: '';
+            width: 4px;
+            height: 30px;
+            background: #ff6b6b;
+            border-radius: 2px;
+        }
+        
+        .section {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .section-title {
+            color: #4ecdc4;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+        
+        .formula {
+            background: #0d1b2a;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            color: #ffd93d;
+            border-left: 3px solid #ffd93d;
+        }
+        
+        .key-point {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin: 10px 0;
+        }
+        .key-point::before {
+            content: '✓';
+            color: #4ecdc4;
+            font-weight: bold;
+        }
+        
+        .warning {
+            background: rgba(255,107,107,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border-left: 3px solid #ff6b6b;
+            color: #ff6b6b;
+        }
+        .warning::before { content: '⚠️ '; }
+        
+        .example {
+            background: rgba(78,205,196,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        .example-title { color: #4ecdc4; font-weight: bold; margin-bottom: 8px; }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        th {
+            background: rgba(0,212,255,0.2);
+            color: #00d4ff;
+        }
+        td { background: rgba(255,255,255,0.03); }
+        
+        .nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .nav-item {
+            background: rgba(255,255,255,0.05);
+            padding: 10px 20px;
+            border-radius: 25px;
+            color: #00d4ff;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .nav-item:hover {
+            background: rgba(0,212,255,0.2);
+            transform: translateY(-2px);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8em; }
+            .chapter-title { font-size: 1.3em; }
+            .formula { font-size: 0.9em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📐 高一下学期数学知识点</h1>
+            <p class="subtitle">北师大版教材同步整理</p>
+            <div class="meta">
+                <span class="meta-item">📚 必修二</span>
+                <span class="meta-item">📊 必修四</span>
+                <span class="meta-item">🔢 必修五</span>
+            </div>
+        </header>
+        
+        <nav class="nav">
+            <a href="#chapter1" class="nav-item">直线与方程</a>
+            <a href="#chapter2" class="nav-item">圆的方程</a>
+            <a href="#chapter3" class="nav-item">立体几何</a>
+            <a href="#chapter4" class="nav-item">三角函数</a>
+            <a href="#chapter5" class="nav-item">数列</a>
+            <a href="#chapter6" class="nav-item">不等式</a>
+        </nav>
+        
+        <!-- 第一章：直线与方程 -->
+        <div class="chapter" id="chapter1">
+            <h2 class="chapter-title">第一章 直线与方程（必修二 M2-1）</h2>
+            
+            <div class="section">
+                <h3 class="section-title">1.1 直线的斜率</h3>
+                <div class="key-point">斜率 k 表示直线的倾斜程度</div>
+                <div class="formula">k = tan α = (y₂ - y₁) / (x₂ - x₁)</div>
+                <div class="warning">当直线与 x 轴垂直时，斜率不存在</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">1.2 直线的方程（五种形式）</h3>
+                <table>
+                    <tr><th>形式</th><th>方程</th><th>适用条件</th></tr>
+                    <tr><td>点斜式</td><td>y - y₀ = k(x - x₀)</td><td>斜率存在</td></tr>
+                    <tr><td>斜截式</td><td>y = kx + b</td><td>斜率存在</td></tr>
+                    <tr><td>两点式</td><td>(y-y₁)/(y₂-y₁) = (x-x₁)/(x₂-x₁)</td><td>y₁≠y₂, x₁≠x₂</td></tr>
+                    <tr><td>截距式</td><td>x/a + y/b = 1</td><td>a≠0, b≠0</td></tr>
+                    <tr><td>一般式</td><td>Ax + By + C = 0</td><td>所有直线</td></tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">1.3 两直线的位置关系</h3>
+                <div class="formula">
+平行：k₁ = k₂ 且 b₁ ≠ b₂<br>
+垂直：k₁ · k₂ = -1<br>
+相交：k₁ ≠ k₂
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">1.4 点到直线的距离</h3>
+                <div class="formula">d = |Ax₀ + By₀ + C| / √(A² + B²)</div>
+                <div class="example">
+                    <div class="example-title">例题</div>
+                    点 P(1,2) 到直线 3x + 4y - 5 = 0 的距离：<br>
+                    d = |3×1 + 4×2 - 5| / √(9+16) = |6| / 5 = 6/5
+                </div>
+            </div>
+        </div>
+        
+        <!-- 第二章：圆的方程 -->
+        <div class="chapter" id="chapter2">
+            <h2 class="chapter-title">第二章 圆的方程（必修二 M2-2）</h2>
+            
+            <div class="section">
+                <h3 class="section-title">2.1 圆的标准方程</h3>
+                <div class="formula">(x - a)² + (y - b)² = r²</div>
+                <div class="key-point">圆心：(a, b)，半径：r</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">2.2 圆的一般方程</h3>
+                <div class="formula">x² + y² + Dx + Ey + F = 0</div>
+                <div class="key-point">圆心：(-D/2, -E/2)</div>
+                <div class="key-point">半径：r = √[(D²+E²)/4 - F]</div>
+                <div class="warning">条件：D² + E² - 4F > 0</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">2.3 直线与圆的位置关系</h3>
+                <div class="formula">
+设圆心到直线距离为 d，半径为 r：<br>
+相离：d > r<br>
+相切：d = r<br>
+相交：d < r
+                </div>
+            </div>
+        </div>
+        
+        <!-- 第三章：立体几何 -->
+        <div class="chapter" id="chapter3">
+            <h2 class="chapter-title">第三章 立体几何（必修二 M2-3）</h2>
+            
+            <div class="section">
+                <h3 class="section-title">3.1 空间几何体</h3>
+                <div class="key-point">棱柱、棱锥、圆柱、圆锥、球</div>
+                <table>
+                    <tr><th>几何体</th><th>体积公式</th><th>表面积</th></tr>
+                    <tr><td>球</td><td>V = 4πr³/3</td><td>S = 4πr²</td></tr>
+                    <tr><td>圆柱</td><td>V = πr²h</td><td>S = 2πr² + 2πrh</td></tr>
+                    <tr><td>圆锥</td><td>V = πr²h/3</td><td>S = πr² + πrl</td></tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">3.2 空间直线与平面</h3>
+                <div class="formula">
+异面直线：不在同一平面内，无交点<br>
+直线与平面平行：直线与平面内某直线平行<br>
+平面与平面平行：无公共点
+                </div>
+            </div>
+        </div>
+        
+        <!-- 第四章：三角函数 -->
+        <div class="chapter" id="chapter4">
+            <h2 class="chapter-title">第四章 三角函数（必修四 M4）</h2>
+            
+            <div class="section">
+                <h3 class="section-title">4.1 任意角与弧度制</h3>
+                <div class="formula">
+弧度转换：π rad = 180°<br>
+弧长公式：l = |α| · r<br>
+扇形面积：S = ½|α|r² = ½lr
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">4.2 三角函数定义</h3>
+                <div class="formula">
+设角 α 终边上点 P(x,y)，r = √(x²+y²)：<br>
+sin α = y/r<br>
+cos α = x/r<br>
+tan α = y/x (x≠0)
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">4.3 特殊角三角函数值</h3>
+                <table>
+                    <tr><th>角度</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr>
+                    <tr><th>弧度</th><td>0</td><td>π/6</td><td>π/4</td><td>π/3</td><td>π/2</td></tr>
+                    <tr><th>sin</th><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td></tr>
+                    <tr><th>cos</th><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td></tr>
+                    <tr><th>tan</th><td>0</td><td>√3/3</td><td>1</td><td>√3</td><td>不存在</td></tr>
+                </table>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">4.4 三角恒等式</h3>
+                <div class="formula">
+同角关系：<br>
+sin²α + cos²α = 1<br>
+tan α = sin α / cos α<br>
+<br>
+诱导公式（奇变偶不变，符号看象限）：<br>
+sin(π-α) = sin α<br>
+cos(π-α) = -cos α<br>
+sin(π/2-α) = cos α<br>
+<br>
+和差公式：<br>
+sin(α±β) = sinαcosβ ± cosαsinβ<br>
+cos(α±β) = cosαcosβ - sinαsinβ<br>
+<br>
+二倍角公式：<br>
+sin2α = 2sinαcosα<br>
+cos2α = cos²α - sin²α = 2cos²α - 1 = 1 - 2sin²α
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">4.5 三角函数图像</h3>
+                <div class="formula">
+y = A·sin(ωx + φ) + k<br>
+<br>
+振幅：|A|<br>
+周期：T = 2π/|ω|<br>
+相位：φ<br>
+初相：ωx + φ = 0 时的 x 值
+                </div>
+            </div>
+        </div>
+        
+        <!-- 第五章：数列 -->
+        <div class="chapter" id="chapter5">
+            <h2 class="chapter-title">第五章 数列（必修五 M5-1）</h2>
+            
+            <div class="section">
+                <h3 class="section-title">5.1 等差数列</h3>
+                <div class="formula">
+通项公式：aₙ = a₁ + (n-1)d<br>
+前 n 项和：Sₙ = na₁ + n(n-1)d/2 = n(a₁+aₙ)/2
+                </div>
+                <div class="key-point">公差 d = aₙ₊₁ - aₙ</div>
+                <div class="key-point">性质：若 m+n = p+q，则 aₘ + aₙ = aₚ + aq</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">5.2 等比数列</h3>
+                <div class="formula">
+通项公式：aₙ = a₁ · qⁿ⁻¹<br>
+前 n 项和：<br>
+  q ≠ 1：Sₙ = a₁(1-qⁿ)/(1-q) = a₁(qⁿ-1)/(q-1)<br>
+  q = 1：Sₙ = na₁
+                </div>
+                <div class="key-point">公比 q = aₙ₊₁ / aₙ</div>
+                <div class="key-point">性质：若 m+n = p+q，则 aₘ · aₙ = aₚ · aq</div>
+                <div class="warning">求和公式要注意 q = 1 的情况</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">5.3 数列求和方法</h3>
+                <div class="formula">
+公式法：直接用等差/等比公式<br>
+分组求和法：分成若干可求和的部分<br>
+裂项相消法：如 1/n(n+1) = 1/n - 1/(n+1)<br>
+错位相减法：适用于 aₙ = f(n)·g(n) 型
+                </div>
+            </div>
+        </div>
+        
+        <!-- 第六章：不等式 -->
+        <div class="chapter" id="chapter6">
+            <h2 class="chapter-title">第六章 不等式（必修五 M5-2）</h2>
+            
+            <div class="section">
+                <h3 class="section-title">6.1 一元二次不等式</h3>
+                <div class="formula">
+ax² + bx + c > 0 (a > 0)：<br>
+  Δ > 0：x < x₁ 或 x > x₂<br>
+  Δ = 0：x ≠ -b/2a<br>
+  Δ < 0：全体实数<br>
+<br>
+ax² + bx + c < 0 (a > 0)：<br>
+  Δ > 0：x₁ < x < x₂<br>
+  Δ = 0：无解<br>
+  Δ < 0：无解
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">6.2 基本不等式</h3>
+                <div class="formula">
+均值不等式：√(ab) ≤ (a+b)/2 ≤ √[(a²+b²)/2]<br>
+（a, b > 0，当 a = b 时取等）<br>
+<br>
+重要变形：<br>
+a + b ≥ 2√(ab)<br>
+ab ≤ (a+b)²/4<br>
+a² + b² ≥ 2ab
+                </div>
+                <div class="example">
+                    <div class="example-title">应用</div>
+                    求 x + 1/x 的最小值（x > 0）：<br>
+                    x + 1/x ≥ 2√(x · 1/x) = 2<br>
+                    最小值为 2，当 x = 1 时取到
+                </div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">6.3 线性规划</h3>
+                <div class="key-point">目标函数 z = ax + by</div>
+                <div class="key-point">约束条件为线性不等式组</div>
+                <div class="key-point">最优解在可行域边界顶点处</div>
+            </div>
+        </div>
+        
+        <!-- 总结 -->
+        <div class="chapter">
+            <h2 class="chapter-title">📝 学习要点总结</h2>
+            <div class="section">
+                <h3 class="section-title">重点章节</h3>
+                <div class="key-point">三角函数恒等变换（必修四）</div>
+                <div class="key-point">数列通项与求和（必修五）</div>
+                <div class="key-point">直线与圆的位置关系（必修二）</div>
+                <div class="key-point">基本不等式应用（必修五）</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">易错提醒</h3>
+                <div class="warning">斜率不存在的情况（垂直直线）</div>
+                <div class="warning">等比数列求和时 q = 1 的特例</div>
+                <div class="warning">均值不等式取等条件 a = b</div>
+                <div class="warning">三角函数诱导公式的符号判断</div>
+            </div>
+            
+            <div class="section">
+                <h3 class="section-title">高考常考题型</h3>
+                <div class="key-point">直线与圆的相交弦长问题</div>
+                <div class="key-point">三角函数图像性质（周期、振幅、相位）</div>
+                <div class="key-point">等差等比数列综合题</div>
+                <div class="key-point">利用基本不等式求最值</div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>📚 基于 math-edu-assistant 知识库生成</p>
+            <p>📖 北师大版高中数学教材同步</p>
+            <p>© 2026 | 知识整理辅助工具</p>
+        </footer>
+    </div>
+</body>
+</html>
